@@ -1,0 +1,25 @@
+{
+  "city": "Троицк, Челябинская, Россия",
+  "lat": 54.09224,
+  "lon": 61.56756,
+  "auto_start": true,
+  "notifications": true,
+  "update_interval": 5,
+  "theme": "dark_orange",
+  "language": "en",
+  "saved_cities": [
+    {
+      "name": "Троицк, Челябинская, Россия",
+      "lat": 54.09224,
+      "lon": 61.56756
+    }
+  ],
+  "mini_position": {
+    "x": 100,
+    "y": 100
+  },
+  "window_size": {
+    "width": 440,
+    "height": 700
+  }
+}

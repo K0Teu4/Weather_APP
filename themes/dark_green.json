@@ -1,0 +1,21 @@
+{
+    "name": "Тёмно-зелёная",
+    "background": {
+        "start": "#1a2e1a",
+        "middle": "#224022",
+        "end": "#1a2e1a"
+    },
+    "card": "rgba(255, 255, 255, 8)",
+    "card_hover": "rgba(255, 255, 255, 15)",
+    "text": {
+        "primary": "white",
+        "secondary": "rgba(255,255,255,170)",
+        "muted": "rgba(255,255,255,120)"
+    },
+    "accent": "#66BB6A",
+    "accent_hover": "#4CAF50",
+    "temp_high": "#FFD700",
+    "temp_low": "#87CEEB",
+    "border": "none",
+    "shadow": "rgba(0,0,0,60)"
+}

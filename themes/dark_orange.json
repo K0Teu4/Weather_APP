@@ -1,0 +1,21 @@
+{
+    "name": "Тёмно-оранжевая",
+    "background": {
+        "start": "#2e1a1a",
+        "middle": "#402222",
+        "end": "#2e1a1a"
+    },
+    "card": "rgba(255, 255, 255, 8)",
+    "card_hover": "rgba(255, 255, 255, 15)",
+    "text": {
+        "primary": "white",
+        "secondary": "rgba(255,255,255,170)",
+        "muted": "rgba(255,255,255,120)"
+    },
+    "accent": "#FF8A65",
+    "accent_hover": "#FF7043",
+    "temp_high": "#FFD700",
+    "temp_low": "#87CEEB",
+    "border": "none",
+    "shadow": "rgba(0,0,0,60)"
+}
